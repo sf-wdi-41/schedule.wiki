@@ -32,3 +32,4 @@ __Good Reading__
 
 __Practice__
 https://github.com/SF-WDI-LABS/debug-drills
+https://github.com/SF-WDI-LABS/debugging-challenges
